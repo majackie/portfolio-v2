@@ -14,18 +14,17 @@ function Experience() {
         </div>
         <ul className="list-disc pl-6">
           <li>
-            Surrey Cash for Gold relied on error-prone Excel files with no
-            backup or remote access; migrated all data to an on-premises
-            PostgreSQL database with nightly automated sync, OS imaged four
-            workstations and sourced hardware tailored to client needs,
-            modernizing operations and eliminating data loss risk
+            Eliminated data loss risk and modernized operations for Surrey Cash
+            for Gold by migrating error-prone Excel files to an on-premises
+            PostgreSQL database with nightly automated sync, saving $600/year
+            over cloud alternatives, imaging four workstations and sourcing
+            hardware tailored to client needs
           </li>
           <li>
-            Co Chau operated with no suitable hardware, payment system or
-            security infrastructure; assembled a custom workstation, integrated
-            a POS system and installed six on-premises IP cameras with remote
-            live monitoring and automated backup, saving $720/year over
-            cloud-based alternatives
+            Saved $720/year over cloud alternatives for Co Chau by assembling a
+            custom workstation, integrating a POS system and installing six
+            on-premises IP cameras with remote live monitoring and automated
+            backup
           </li>
         </ul>
       </div>
@@ -150,6 +149,12 @@ function Experience() {
             Provided exceptional customer service by addressing inquiries,
             resolving issues, offering tailored solutions to meet individual
             needs and educating customers on best practices for device usage
+          </li>
+          <li>
+            Exceeded monthly sales targets and consistently led provincial and
+            national leaderboards, achieving numerous first-place finishes by
+            effectively understanding their needs and offering tailored product
+            recommendations
           </li>
         </ul>
       </div>
