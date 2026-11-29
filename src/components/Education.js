@@ -11,7 +11,7 @@ function Education() {
           <div>British Columbia Institute of Technology</div>
           <div className="flex justify-between text-sm lg:text-base">
             <span>Burnaby, BC</span>
-            <span>Sep 2024 - May 2026</span>
+            <span>Sep 2024 - Dec 2026</span>
           </div>
         </div>
         <div className="mt-2">
