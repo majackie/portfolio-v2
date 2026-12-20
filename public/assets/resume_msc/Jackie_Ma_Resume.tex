@@ -1,0 +1,203 @@
+%-------------------------
+% Resume in Latex
+% Original Template : sb2nov (https://github.com/sb2nov/resume)
+% Modified Template : Jake Gutierrez (https://github.com/jakegut/resume)
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-----------RESUME STARTS HERE-----------
+
+\begin{document}
+
+\begin{center}
+	\small
+	\textbf{\Huge \scshape JACKIE MA} \\ \vspace{1pt}
+	\href{tel:7789800709}{(778) 980-0709} $|$ \href{mailto:jackiema.mzt@gmail.com}{{jackiema.mzt@gmail.com}} $|$
+	\href{https://www.linkedin.com/in/majackie-/}{{linkedin.com/in/majackie-/}} $|$
+	\href{https://github.com/majackie/}{{github.com/majackie/}} $|$ \href{https://jackiema.ca/}{{jackiema.ca}}
+\end{center}
+
+%-----------EDUCATION-----------
+\section{EDUCATION}
+\resumeSubHeadingListStart
+
+\resumeSubheading
+{Bachelor of Science in Applied Computer Science}{Sep 2024 -- Jun 2027}
+{British Columbia Institute of Technology}{Burnaby, BC}
+
+\resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{EXPERIENCE}
+\resumeSubHeadingListStart
+
+\resumeSubheading
+{IT Consultant}{May 2024 -- Present}
+{Self-employed}{Vancouver, BC}
+\resumeItemListStart
+  \resumeItem{Migrated client records from spreadsheets to an on-premises PostgreSQL database with nightly automated sync and imaged four workstations to save \$600/year}
+  \resumeItem{Deployed a PoE network with six UniFi IP cameras and live remote viewing and configured firewall rules for secure remote management and automated backups to save \$720/year}
+\resumeItemListEnd
+
+\resumeSubheading
+{Full-Stack Developer}{Sep 2023 -- Dec 2023}
+{TeraDrive}{Burnaby, BC}
+\resumeItemListStart
+  \resumeItem{Built a web-based case tracking application integrated with the Monday.com API to centralize team records}
+  \resumeItem{Designed a PostgreSQL schema and CRUD workflows to migrate board data and support scalable queries}
+\resumeItemListEnd
+
+\resumeSubheading
+{Software Developer}{Apr 2023 -- May 2023}
+{MealPlanIQ}{Burnaby, BC}
+\resumeItemListStart
+  \resumeItem{Built a web application to generate tailored meal plans from user dietary constraints and BMI inputs}
+  \resumeItem{Deployed the application and database on Google Cloud Platform for reliable access}
+\resumeItemListEnd
+
+\resumeSubheading
+{Customer Service and Technical Support}{Jan 2014 -- Apr 2021}
+{Telus}{Vancouver, BC}
+\resumeItemListStart
+  \resumeItem{Resolved device and network issues on inbound and outbound calls and escalated complex cases while protecting sensitive account data}
+  \resumeItem{Wrote training documentation for staff and trained coworkers and customers on devices and support procedures}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------VOLUNTEER-----------
+\section{VOLUNTEER}
+\resumeSubHeadingListStart
+
+\resumeSubheading
+{School Volunteer}{Jun 2024 -- Present}
+{Windsor Elementary (Burnaby School District)}{Burnaby, BC}
+\resumeItemListStart
+  \resumeItem{Supported multiple classrooms by assisting students and staff during daily lessons and field trips}
+  \resumeItem{Completed over 300 volunteer hours across school activities and special events}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{PROJECTS}
+\resumeSubHeadingListStart
+
+\resumeProjectHeading
+{\textbf{\href{https://github.com/majackie/hashiko}{{Hashiko}}} $|$ \emph{Go, Python, Flask, PostgreSQL, SHA-256}}{\small{Sep 2025 -- Apr 2026}}
+\resumeItemListStart
+  \resumeItem{Designed and built Hashiko, a distributed file integrity monitoring system with Go agents hashing five critical Linux directories using SHA-256 and filtering volatile paths to cut false positives}
+  \resumeItem{Developed a Flask and PostgreSQL ingestion server using composite indexes and parameterized queries to block all 25 tested SQL injection attempts}
+  \resumeItem{Implemented file-backed queue retry logic to prevent data loss during network outages and delivered all records after reconnection in integration tests}
+  \resumeItem{Validated the system through unit and integration testing with 10 agents sustaining 28.3 events/sec at a 165 ms p95 response time and 87 MB peak memory}
+\resumeItemListEnd
+
+\resumeProjectHeading
+{\textbf{\href{https://addons.mozilla.org/en-US/firefox/addon/netflix-1080p-ua/}{{Netflix1080pUA}}} $|$ \emph{JavaScript, WebExtensions API, HTTP Headers}}{\small{Feb 2026 -- Apr 2026}}
+\resumeItemListStart
+  \resumeItem{Restored 1080p Netflix streaming on Linux by publishing a Firefox extension to modify HTTP request headers and reached thousands of active users with a 4.4/5 rating}
+\resumeItemListEnd
+
+\resumeProjectHeading
+{\textbf{\href{https://github.com/majackie/DistributedHashRecovery}{{DistributedHashRecovery}}} $|$ \emph{Python, Sockets, Distributed Systems, Cryptography}}{\small{Nov 2025 -- Dec 2025}}
+\resumeItemListStart
+  \resumeItem{Built a distributed password recovery system for Linux shadow files in Python using sockets to coordinate worker nodes, reassign tasks from disconnected nodes and halt all workers on a match}
+  \resumeItem{Added checkpoint-based progress tracking and SSH-driven remote deployment to scale the search across multiple machines}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-------------------------------------------
+\end{document}

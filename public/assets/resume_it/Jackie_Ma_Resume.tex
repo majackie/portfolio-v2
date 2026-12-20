@@ -1,0 +1,190 @@
+%-------------------------
+% Resume in Latex
+% Original Template : sb2nov (https://github.com/sb2nov/resume)
+% Modified Template : Jake Gutierrez (https://github.com/jakegut/resume)
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-----------RESUME STARTS HERE-----------
+
+\begin{document}
+
+\begin{center}
+	\small
+	\textbf{\Huge \scshape JACKIE MA} \\ \vspace{1pt}
+	\href{tel:7789800709}{(778) 980-0709} $|$ \href{mailto:jackiema.mzt@gmail.com}{{jackiema.mzt@gmail.com}} $|$
+	\href{https://www.linkedin.com/in/majackie-/}{{linkedin.com/in/majackie-/}} $|$
+	\href{https://github.com/majackie/}{{github.com/majackie/}} $|$ \href{https://jackiema.ca/}{{jackiema.ca}}
+\end{center}
+
+%-----------EXPERIENCE-----------
+\section{EXPERIENCE}
+\resumeSubHeadingListStart
+
+\resumeSubheading
+{IT Consultant}{May 2024 -- Present}
+{Self-employed}{Vancouver, BC}
+\resumeItemListStart
+\resumeItem{Standardized four Windows workstations with Microsoft Office Suite and tailored hardware for Surrey Cash for Gold by sourcing compatible components and imaging each machine to ensure consistent setup across staff devices}
+\resumeItem{Eliminated recurring data loss from error-prone Excel spreadsheets at Surrey Cash for Gold by migrating records to an on-premises PostgreSQL database with nightly automated sync and saved \$600/year over cloud alternatives}
+\resumeItem{Strengthened site security for Co Chau by installing six on-premises IP cameras with remote off-site viewing and automated backup while monitoring automated alerts by date, time and zone to detect and address incidents}
+\resumeItem{Reduced annual operating costs by \$720 for Co Chau over cloud alternatives by building a custom Windows workstation and integrating a POS system to deliver reliable daily retail operations}
+\resumeItemListEnd
+
+\resumeSubheading
+{Full-Stack Developer}{Sep 2023 -- Dec 2023}
+{TeraDrive}{Burnaby, BC}
+\resumeItemListStart
+\resumeItem{Streamlined issue triage across the development team by logging tasks in Trello, assessing ticket impact and urgency with T-shirt sizing and tracking each request from creation through completion}
+\resumeItem{Delivered \$13,000 in estimated annual labour savings by building a full-stack case tracking app with the Monday.com API and PostgreSQL to improve workflows and cut daily lookup time by ten minutes per employee}
+\resumeItemListEnd
+
+\resumeSubheading
+{Software Developer}{Apr 2023 -- May 2023}
+{MealPlanIQ}{Burnaby, BC}
+\resumeItemListStart
+\resumeItem{Restored availability for a custom meal-planning web application on Google Cloud Platform by reviewing deployment logs, tracing root causes to version compatibility conflicts and applying targeted technical fixes}
+\resumeItemListEnd
+
+\resumeSubheading
+{Customer Service}{Jan 2014 -- Apr 2021}
+{Telus}{Vancouver, BC}
+\resumeItemListStart
+\resumeItem{Resolved first-level technical issues for smartphones, smartwatches, tablets, laptops, Bluetooth devices and wireless networks through inbound and outbound support calls in person and remotely}
+\resumeItem{Protected client privacy during account setups and password resets by verifying details against records with strict confidentiality and tact while handling SIN, driver's license and personal or business income information}
+\resumeItem{Minimized service disruptions during complex incidents and outages by prioritizing urgent requests, escalating unresolved issues to specialized teams and monitoring escalated tickets through completion}
+\resumeItem{Improved team consistency and client self-sufficiency by authoring knowledge base articles and staff documentation while training customers on device usage and mentoring coworkers}
+\resumeItem{Led provincial and national leaderboards for customer service and sales in a fast-paced environment by resolving concerns for diverse clients with empathy and recommending tailored products}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{PROJECTS}
+\resumeSubHeadingListStart
+
+\resumeProjectHeading
+{\textbf{\href{https://addons.mozilla.org/en-US/firefox/addon/netflix-1080p-ua/}{{Netflix1080pUA}}} $|$ \emph{JavaScript, WebExtensions API, HTTP Headers}}{\small{Feb 2026 -- Apr 2026}}
+\resumeItemListStart
+\resumeItem{Fixed 1080p streaming on Linux by building and publishing a Firefox extension to adjust HTTP request headers and reaching thousands of active users with a 4.4/5 rating on the Firefox Add-ons store}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------PROGRAMMING SKILLS-----------
+\section{TECHNICAL SKILLS}
+\begin{itemize}[leftmargin=0.15in, label={}]
+	\small{\item{
+                \textbf{Service Desk and ITSM}{: First-level remote support, incident troubleshooting and escalation, ticket lifecycle tracking, account administration, password resets, alarm monitoring, customer training, technical documentation} \\
+                \textbf{Systems and Networking}{: Windows, Microsoft Office Suite, networking, computer and network peripherals, telephony, workstation imaging, diagnostic utilities, backup, log analysis, Linux} \\
+		      }}
+\end{itemize}
+
+%-----------EDUCATION-----------
+\section{EDUCATION}
+\resumeSubHeadingListStart
+
+\resumeSubheading
+{Bachelor of Science in Applied Computer Science}{Sep 2024 -- Dec 2026}
+{British Columbia Institute of Technology}{Burnaby, BC}
+
+\resumeSubheading
+{Diploma in Computer Systems Technology}{Jan 2022 -- Dec 2023}
+{British Columbia Institute of Technology}{Burnaby, BC}
+
+\resumeSubHeadingListEnd
+
+%-------------------------------------------
+\end{document}
